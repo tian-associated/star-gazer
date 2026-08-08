@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Star Atlas">
+  <defs><radialGradient id="sky" cx="50%" cy="18%" r="90%"><stop stop-color="#273e82"/><stop offset=".62" stop-color="#101b43"/><stop offset="1" stop-color="#050814"/></radialGradient><filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)"/><circle cx="256" cy="256" r="156" fill="none" stroke="#b8c8ff" stroke-opacity=".45" stroke-width="3"/><path d="M256 90v332M90 256h332" stroke="#b8c8ff" stroke-opacity=".28" stroke-width="2"/>
+  <path d="m256 132 15 88 88 15-88 15-15 88-15-88-88-15 88-15z" fill="#fff7d2" filter="url(#glow)"/><circle cx="132" cy="155" r="7" fill="#cce3ff"/><circle cx="398" cy="177" r="5" fill="#cce3ff"/><circle cx="370" cy="365" r="8" fill="#cce3ff"/><circle cx="139" cy="354" r="5" fill="#cce3ff"/>
+</svg>

@@ -17,3 +17,11 @@ Any static server works. For example: `npx serve .` then open it on an HTTPS-cap
 ## Sensors
 
 Most mobile browsers require an explicit user gesture before granting motion/orientation access. Compass accuracy is hardware/browser dependent; use **North calibration** if the view is rotated.
+
+## Use it on an iPhone (no App Store)
+
+1. Open the GitHub Pages URL in **Safari** on the iPhone (not an in-app browser).
+2. Tap **Share** → **Add to Home Screen** → **Add**.
+3. Open **Star Atlas** from the Home Screen once while connected; it caches the app and bundled catalogue for offline use.
+
+The gyroscope/compass and location permissions are requested only after tapping the respective buttons. GitHub Pages must be enabled with **Settings → Pages → Build and deployment → Source: GitHub Actions** for the deployment workflow to publish the URL.
