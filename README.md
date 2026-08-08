@@ -1,4 +1,6 @@
-# Gyro Star Atlas
+# star-gazer
+
+## Gyro Star Atlas
 
 An installable, privacy-friendly star atlas that works without a network connection after first load. It uses device orientation to aim the sky view and has a bundled bright-star catalogue for instant use.
 
