@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#050814"><link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css"><title>Gyro Star Atlas</title>
+</head>
+<body>
+  <main>
+    <header><div><p class="eyebrow">OFFLINE STAR ATLAS</p><h1>Sky now</h1></div><output id="status">Initializing…</output></header>
+    <section id="sky" aria-label="Interactive star field"><div class="horizon"></div><div id="stars"></div><div id="reticle"><span></span></div><div class="card" id="target">Point your phone skyward</div></section>
+    <section class="controls">
+      <button id="sensorButton">Enable gyro & compass</button><button id="locationButton" class="secondary">Use my location</button>
+      <button id="northButton" class="secondary">North calibration</button>
+    </section>
+    <section class="readout"><div><small>AZIMUTH</small><strong id="azimuth">—</strong></div><div><small>ALTITUDE</small><strong id="altitude">—</strong></div><div><small>POSITION</small><strong id="position">Manual · 0°, 0°</strong></div></section>
+    <details><summary>Offline catalogue</summary><p>Loaded: <span id="catalogueCount">0</span> stars. Import a JSON catalogue downloaded from a trusted GitHub Release; it stays on this device.</p><input id="catalogueFile" type="file" accept="application/json"><button id="resetCatalogue" class="link">Restore bundled catalogue</button></details>
+  </main><script type="module" src="app.js"></script>
+</body>
+</html>
